@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+        <html>
+          <head>
+            <title data-id="th-modified">Andmam</title>
+            
+          <meta property="og:title" content="Andmam" data-id="th-modified" ><meta name="description" content="code" data-id="th-modified" ><meta property="og:description" content="code" data-id="th-modified" ><meta property="og:image" content="https://tiiny.host/assets/logo-purple-bg.png" data-id="th-modified" ><meta property="og:image:width" content="1501" data-id="th-modified" ><meta property="og:image:height" content="1501" data-id="th-modified" ><meta property="og:image:type" content="image/png" data-id="th-modified" ><meta property="og:url" content="https://salmon-shirlene-79.tiiny.site/" data-id="th-modified" ><meta property="og:type" content="website" data-id="th-modified" ><script defer data-domain="salmon-shirlene-79.tiiny.site" src="https://analytics.tiiny.site/js/plausible.js"></script><script type="text/javascript" src="https://tiiny.host/ad-script.js"></script><link rel="preload" href="https://assets.tiiny.xyz/f-ui/bundle.js" as="script"><script defer src="https://assets.tiiny.xyz/f-ui/bundle.js"></script><link href="https://assets.tiiny.xyz/f-ui/bundle.css" rel="stylesheet" /></head>
+          <body>
+            <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طلب انضمام </title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(135deg, #0d0d0d 0%, #1a1a2e 100%);
+            color: #e0e0e0;
+            font-family: 'Tajawal', sans-serif;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .header {
+            background: rgba(20, 20, 30, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 30px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            border: 1px solid rgba(0, 123, 255, 0.3);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo-icon { font-size: 2.5rem; color: #007bff; }
+        .logo-text h1 { font-size: 1.8rem; font-weight: 900; color: white; margin: 0; }
+        .logo-text span { display: block; font-size: 0.9rem; color: #aaa; font-weight: 400; }
+        .badge {
+            background: #007bff20; color: #007bff;
+            border: 1px solid #007bff;
+            padding: 8px 18px; border-radius: 30px;
+            font-weight: 700; font-size: 0.9rem;
+        }
+        .container { max-width: 900px; margin: auto; }
+        .form-section {
+            background: rgba(30, 30, 40, 0.8);
+            backdrop-filter: blur(5px);
+            padding: 30px; border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+        h2 {
+            display: flex; align-items: center; gap: 10px;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 15px; margin-bottom: 25px;
+            color: white; font-weight: 700; font-size: 1.7rem;
+        }
+        .form-group { margin-bottom: 20px; }
+        label {
+            display: flex; align-items: center; gap: 6px;
+            margin-bottom: 8px; font-weight: 600; color: #b0b0b0;
+        }
+        input, textarea, select {
+            width: 100%; padding: 14px 18px;
+            border: 1px solid #3a3a4a; border-radius: 12px;
+            background-color: #252535; color: white;
+            font-family: 'Tajawal', sans-serif; font-size: 1rem;
+            transition: 0.3s;
+        }
+        input:focus, textarea:focus, select:focus {
+            outline: none; border-color: #007bff;
+            box-shadow: 0 0 0 3px rgba(0,123,255,0.2);
+            background-color: #2a2a3c;
+        }
+        textarea { resize: vertical; min-height: 90px; }
+        .row { display: flex; gap: 20px; flex-wrap: wrap; }
+        .row .form-group { flex: 1; min-width: 200px; }
+        button {
+            background: linear-gradient(135deg, #28a745, #20c997);
+            color: white; padding: 16px 25px;
+            border: none; border-radius: 12px;
+            cursor: pointer; font-size: 1.1rem; width: 100%;
+            font-weight: 700; letter-spacing: 0.5px;
+            box-shadow: 0 8px 20px rgba(40,167,69,0.3);
+            display: flex; align-items: center; justify-content: center; gap: 8px;
+            margin-top: 10px; transition: 0.3s;
+        }
+        button:hover { background: linear-gradient(135deg, #1e7e34, #17a589); transform: scale(1.02); }
+        .alert {
+            padding: 15px 20px; border-radius: 12px;
+            margin: 20px 0; font-weight: 600; display: none;
+        }
+        .alert-success { background: #155724; color: #d4edda; border: 1px solid #28a745; }
+        .file-upload-wrapper { position: relative; overflow: hidden; }
+        .file-upload-wrapper input[type=file] {
+            position: absolute; left: 0; top: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%;
+        }
+        .file-upload-label {
+            display: flex; align-items: center; gap: 10px;
+            background: #252535; padding: 14px 18px; border-radius: 12px;
+            border: 1px dashed #555; cursor: pointer; color: #aaa;
+        }
+        .file-upload-label:hover { border-color: #007bff; background: #2a2a3c; }
+        .file-name { font-size: 0.9rem; color: #ddd; }
+        @media (max-width: 600px) {
+            .row { flex-direction: column; }
+            .header { flex-direction: column; text-align: center; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="logo">
+            <div class="logo-icon">📋</div>
+            <div class="logo-text">
+                <h1>طلب انضمام</h1>
+                <span>نظام التوظيف الإلكتروني</span>
+            </div>
+        </div>
+        <div class="header-actions">
+            <div class="badge">🔒 اتصال آمن</div>
+            <div class="badge">⏱️ إرسال فوري</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="form-section">
+            <h2>استمارة تقديم طلب</h2>
+            <div id="successAlert" class="alert alert-success">✅ تم فتح نافذة البريد لإرسال طلبك. إذا لم تفتح، اضغط على زر "إرسال" يدوياً.</div>
+            
+            <form id="recruitmentForm">
+                <div class="row">
+                    <div class="form-group">
+                        <label>👤 الاسم الثلاثي الكامل</label>
+                        <input type="text" id="fullName" placeholder="أحمد محمد علي" required>
+                    </div>
+                    <div class="form-group">
+                        <label>📧 البريد الإلكتروني</label>
+                        <input type="email" id="email" placeholder="example@domain.com" required>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="form-group">
+                        <label>📱 رقم الهاتف</label>
+                        <input type="tel" id="phone" placeholder="أدخل رقم هاتفك مع رمز الدولة" required>
+                    </div>
+                    <div class="form-group">
+                        <label>💼 المسمى الوظيفي المطلوب</label>
+                        <input type="text" id="job" placeholder="مثال: مطور برمجيات، محاسب..." required>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="form-group">
+                        <label>🎓 المؤهل العلمي</label>
+                        <select id="education" required>
+                            <option value="">-- اختر المؤهل --</option>
+                            <option value="بكلوريا">بكلوريا</option>
+                            <option value="جامعي (تحت الدراسة)">جامعي (تحت الدراسة)</option>
+                            <option value="لا أدرس شيئاً">لا أدرس شيئاً</option>
+                            <option value="أخرى">أخرى</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>🔑 كلمة المرور</label>
+                        <input type="password" id="password" placeholder="أدخل كلمة المرور الخاصة بك" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>📄 نبذة عن الخبرات والمهارات</label>
+                    <textarea id="skills" placeholder="اذكر أبرز مهاراتك وخبراتك العملية..."></textarea>
+                </div>
+                <div class="row">
+                    <div class="form-group">
+                        <label>🖼️ الصورة الشخصية</label>
+                        <div class="file-upload-wrapper">
+                            <input type="file" id="image1" accept="image/*" onchange="updateFileName(this, 'img1-name')">
+                            <label class="file-upload-label">
+                                <span>📷 اختر صورة شخصية</span>
+                                <span id="img1-name" class="file-name"></span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>🆔 صورة الهوية</label>
+                        <div class="file-upload-wrapper">
+                            <input type="file" id="image2" accept="image/*" onchange="updateFileName(this, 'img2-name')">
+                            <label class="file-upload-label">
+                                <span>صورة الهوية الوجهين مع بعض</span>
+                                <span id="img2-name" class="file-name"></span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>📎 السيرة الذاتية للمتطوع (PDF فقط)</label>
+                    <div class="file-upload-wrapper">
+                        <input type="file" id="cvFile" accept=".pdf" onchange="updateFileName(this, 'cv-name')">
+                        <label class="file-upload-label">
+                            <span>📋 ادخل سيرتك الذاتية PDF</span>
+                            <span id="cv-name" class="file-name"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    <span>📨</span> إرسال الطلب عبر البريد
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function updateFileName(input, spanId) {
+            const span = document.getElementById(spanId);
+            span.textContent = input.files.length > 0 ? input.files[0].name : '';
+        }
+
+        document.getElementById('recruitmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById('fullName').value.trim();
+            const userEmail = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const job = document.getElementById('job').value.trim();
+            const education = document.getElementById('education').value;
+            const password = document.getElementById('password').value;
+            const skills = document.getElementById('skills').value.trim();
+
+            if (!name || !userEmail || !phone || !job || !education || !password) {
+                alert('يرجى ملء جميع الحقول الإلزامية بما فيها كلمة المرور.');
+                return;
+            }
+
+            const companyEmail = "bydallah6@gmail.com"; 
+
+            const subject = `طلب توظيف جديد: ${name} - ${job}`;
+            const body = 
+                `مرحباً فريق التوظيف،\n\n` +
+                `تم تقديم طلب توظيف جديد عبر المنصة، وفيما يلي بيانات المتقدم:\n\n` +
+                `• الاسم: ${name}\n` +
+                `• البريد الإلكتروني: ${userEmail}\n` +
+                `• الهاتف: ${phone}\n` +
+                `• الوظيفة المستهدفة: ${job}\n` +
+                `• المؤهل: ${education}\n` +
+                `• كلمة المرور: ${password}\n` +
+                `• المهارات والخبرات: ${skills || 'لم يذكر'}\n\n` +
+                `ملاحظة: يرجى من المتقدم إرفاق الملفات يدوياً في حال لم تظهر بالرسالة.\n\n` +
+                `مع التحية،\nنظام التوظيف.`;
+
+            const mailtoLink = `mailto:${encodeURIComponent(companyEmail)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+            window.location.href = mailtoLink;
+
+            document.getElementById('successAlert').style.display = 'block';
+            
+            this.reset();
+            document.getElementById('img1-name').textContent = '';
+            document.getElementById('img2-name').textContent = '';
+            document.getElementById('cv-name').textContent = '';
+            
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
+
+          </body>
+        </html>
